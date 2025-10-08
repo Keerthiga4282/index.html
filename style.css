@@ -1,0 +1,196 @@
+  
+    <style>
+        :root {
+    --primaryColor:  #D21825;
+    --secondaryColor: #dc3545;
+    --tertiaryColor: #666666;
+    --darkColor: #000000;
+    --lightColor: #ffffff;
+    --regularFont: 1.6rem;
+    --headingFont: 4rem;
+    --ffPrimary: "Playfair Display", serif;
+    --ffSecondary: "Inter", sans-serif;
+    --border: 1px solid var(--primaryColor);
+    --borderRadius: 0.5rem;
+    --primaryShadow: 0 4px 8px rgba(20, 71, 108, 0.15);
+    --secondaryShadow: 0 8px 16px rgba(20, 71, 108, 0.2);
+    --sidebarWidth: 250px;
+    --sidebarBg: #f8f8f8;
+    --sidebarActiveBg: #e0e0e0;
+    --sidebarTextColor: #333;
+    --sidebarActiveColor: var(--primaryColor);
+}
+
+        html {
+            font-size: 62.5%;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--ffSecondary);
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: var(--tertiaryColor);
+            font-size: var(--regularFont);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background-color: var(--lightColor);
+            border-radius: var(--borderRadius);
+            box-shadow: var(--secondaryShadow);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        header {
+            background-color: var(--lightColor--);
+            color: var(--lightColor);
+            padding: 2.5rem 3rem;
+            text-align: center;
+        }
+        
+        h1 {
+            font-family: var(--ffPrimary);
+            font-size: 2.8rem;
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+             color: var(--darkColor);
+        }
+        
+        .subtitle {
+            font-size: 1.4rem;
+            opacity: 0.9;
+            font-weight: 500;
+             color: var(--darkColor);
+        }
+        
+        .form-container {
+            padding: 2.5rem;
+            flex-grow: 1;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--tertiaryColor);
+        }
+        
+        input, select {
+            width: 100%;
+            padding: 0.8rem;
+            border: var(--border);
+            border-radius: var(--borderRadius);
+            font-family: var(--ffSecondary);
+            font-size: 1.4rem;
+        }
+        
+        .btn-container {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .btn {
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: var(--borderRadius);
+            font-family: var(--ffSecondary);
+            font-size: 1.4rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-weight: 600;
+        }
+        
+        .btn-primary {
+            background-color: var(--primaryColor);
+            color: var(--lightColor);
+        }
+        
+        .btn-primary:hover {
+            background-color: #a0121c;
+        }
+        
+        .btn-secondary {
+            background-color: #6c757d;
+            color: var(--lightColor);
+        }
+        
+        .btn-secondary:hover {
+            background-color: #5a6268;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #f8f9fa;
+            color: var(--tertiaryColor);
+            font-size: 1.3rem;
+            font-weight: 500;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            body {
+                padding: 1.5rem;
+            }
+            
+            .container {
+                border-radius: 0.8rem;
+            }
+            
+            header {
+                padding: 1.8rem;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .form-container {
+                padding: 1.5rem;
+            }
+            .form-group{
+               margin-bottom: 1.5rem;
+            }
+            
+            
+            .btn {
+                padding: 0.7rem 1.2rem;
+                font-size: 1.3rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .btn-container {
+                flex-direction: column;
+            }
+        }
+    </style>
